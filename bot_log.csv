@@ -111,3 +111,4 @@ timestamp_utc,symbol,short_ma,long_ma,holding,action
 2026-11-27 22:49,AAPL,,,,market_closed
 2026-12-01 04:50,AAPL,,,,market_closed
 2026-12-02 12:33,AAPL,,,,market_closed
+2026-12-03 16:43,AAPL,352.05,351.02,True,hold
